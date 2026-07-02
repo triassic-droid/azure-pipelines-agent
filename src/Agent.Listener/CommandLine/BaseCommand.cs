@@ -10,5 +10,7 @@ namespace Agent.Listener.CommandLine
 
         [Option(Constants.Agent.CommandLine.Flags.Version)]
         public bool Version { get; set; }
+
+        public bool Version2 { get; set; }
     }
 }
