@@ -76,8 +76,7 @@ namespace Microsoft.VisualStudio.Services.Agent.Worker.Handlers
             }
             else if (data is PowerShell3HandlerData)
             {
-                #pragma warning disable CA1416 // PowerShell handlers are Windows only
-                // PowerShell3.
+                #pragma warning disable CA1416 
                 handler = HostContext.CreateService<IPowerShell3Handler>();
                 (handler as IPowerShell3Handler).Data = data as PowerShell3HandlerData;
                 #pragma warning restore CA1416
